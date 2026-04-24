@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elbaz Project</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+  <div class="logo">★</div>
+  <h2>Elbaz System</h2>
+  <input type="password" id="password" placeholder="كلمة السر">
+  <button onclick="login()">دخول</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+
+  <div class="sidebar">
+    <h2>ELBAZ</h2>
+    <button onclick="logout()">تسجيل خروج</button>
+  </div>
+
+  <div class="content">
+
+    <div id="helpBox">
+      <h3>📌 طريقة استخدام الموقع</h3>
+      - اكتب اسم + كود + اختار صورة<br>
+      - اضغط إضافة<br>
+      - البيانات بتتحفظ تلقائي في المتصفح<br>
+      - تقدر تحذف أي عنصر بزر X
+    </div>
+
+    <h2>إضافة عنصر</h2>
+
+    <input type="text" id="name" placeholder="اسم">
+    <input type="text" id="code" placeholder="كود">
+    <input type="file" id="image">
+    <button onclick="addItem()">إضافة</button>
+
+    <div class="cards" id="cards"></div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
